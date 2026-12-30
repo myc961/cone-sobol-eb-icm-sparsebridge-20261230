@@ -1,26 +1,26 @@
 ﻿# Cone-Sobol-EB-ICM SparseBridge
 
-Stage 7 release package for the manuscript, figures, and reproducibility code of the Cone-Sobol-EB-ICM SparseBridge project.
+Stage 7 release package for the Cone-Sobol-EB-ICM SparseBridge manuscript, figures, reproducibility code, audited results, and advisor briefing materials.
 
-本仓库是 Cone-Sobol-EB-ICM SparseBridge 项目的 Stage 7 发布包，包含论文稿件、图件和可复现实验代码。
+本仓库是 Cone-Sobol-EB-ICM SparseBridge 项目的 Stage 7 发布包，包含论文稿件、图件、复现代码、审计结果和导师简报材料。
 
 ## Contents
 
 - `manuscript/` contains the available Stage 7 manuscript drafts and audit notes.
 - `figures/` contains the available figures in PDF, PNG, and SVG formats.
 - `repro_code/` contains the reproducibility implementation and smoke-test report.
+- `results/` contains the specified 22 CSV and JSON result files from Stages 3–6.
+- `advisor_briefing/` contains the final DOCX briefing and PPTX presentation. Temporary rendering directories are excluded.
 - `stage7_generate_figures.py` is the Stage 7 figure-generation script.
-- `results/` records the status of the Stage 7 results package.
-- `advisor_briefing/` records the status of the advisor briefing package.
 
 ## Contents 目录
 
 - `manuscript/` 收录当前可用的 Stage 7 论文稿件与核验记录。
 - `figures/` 收录当前可用的 PDF、PNG 和 SVG 图件。
 - `repro_code/` 收录复现代码与 smoke-test 报告。
+- `results/` 收录指定的 22 份 Stage 3–6 CSV 和 JSON 结果文件。
+- `advisor_briefing/` 收录最终 DOCX 汇报和 PPTX 路演文件，临时渲染目录未纳入。
 - `stage7_generate_figures.py` 是 Stage 7 图件生成脚本。
-- `results/` 记录 Stage 7 结果包的实际状态。
-- `advisor_briefing/` 记录导师简报包的实际状态。
 
 ## Reproducibility
 
@@ -28,23 +28,23 @@ The code package includes `repro_code/run_repro_smoke.py` and its recorded `smok
 
 复现实验入口是 `repro_code/run_repro_smoke.py`，对应的记录文件是 `repro_code/smoke_report.json`。请在仓库根目录使用 Python 3 运行 smoke test。
 
-## Availability and omissions
+## Results provenance
 
-The Stage 7 source directory contains manuscript and figures. The source `results/` directory is absent, so no results files were invented or copied from earlier stages. The source `advisor_briefing/` directory exists but contains no usable files, so no advisor briefing was included.
+The 22 files in `results/` were copied with their original filenames from the explicitly specified Stage 3, Stage 4, Stage 4B, Stage 5, and Stage 6 source paths. The two files in `advisor_briefing/` were copied from the Stage 7 source directory. No files were synthesized or taken from an unspecified historical directory.
 
-Stage 7 源目录中存在 manuscript 和 figures。源目录没有 `results/`，因此没有臆造结果，也没有从历史阶段复制结果。源目录中的 `advisor_briefing/` 为空，没有可用导师简报可供发布。
+`results/` 中的 22 个文件按明确指定的 Stage 3、Stage 4、Stage 4B、Stage 5 和 Stage 6 源路径复制，并保留原文件名。`advisor_briefing/` 中的两个文件来自 Stage 7 源目录。没有合成文件，也没有从未指定的历史目录取文件。
 
 ## Scope and provenance
 
-This repository was assembled only from `Stage7_顶刊论文成稿与代码整理_20261230` into the sibling `github_repo_release/` directory. Stage 1–Stage 6 source directories and any previous GitHub repository were left unchanged.
+The release working tree is `github_repo_release/`. Stage 1–Stage 6 source files and any previous GitHub repository were left unchanged. Only the specified result files were read from Stages 3–6 for this release package.
 
-本仓库仅从 `Stage7_顶刊论文成稿与代码整理_20261230` 组织到其下的 `github_repo_release/` 目录。Stage 1–Stage 6 源目录和旧 GitHub 仓库均未修改。
+本发布工作树是 `github_repo_release/`。Stage 1–Stage 6 源文件和旧 GitHub 仓库均未修改。本次发布只读取明确指定的 Stage 3–6 结果文件。
 
 ## Safety and exclusions
 
-The repository excludes Python caches, model checkpoints, array and AnnData files, lock and log files, credentials, secret files, and local caches. Files larger than 25 MB were checked before publication and none were found in the package.
+The repository excludes Python caches, model checkpoints, array and AnnData files, lock and log files, credentials, secret files, local caches, and temporary advisor rendering directories. Files larger than 25 MB were checked before publication.
 
-仓库排除了 Python 缓存、模型检查点、数组与 AnnData 文件、锁文件和日志文件、凭据与密钥文件以及本地缓存。发布前已检查单文件大小，未发现超过 25 MB 的文件。
+仓库排除了 Python 缓存、模型检查点、数组与 AnnData 文件、锁文件和日志文件、凭据与密钥文件、本地缓存以及导师简报临时渲染目录。发布前已检查单文件大小限制。
 
 ## License and citation
 

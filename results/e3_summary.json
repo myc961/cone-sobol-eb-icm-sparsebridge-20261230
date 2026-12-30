@@ -1,0 +1,100 @@
+{
+  "status": "COMPLETE",
+  "n_directions": 39,
+  "audit_denied_count_sum": 0,
+  "eb_snr_validation_by_dataset": [
+    {
+      "dataset": "GSE211862",
+      "spearman_sg_vs_abs_true_lfc": 0.3435967805241951,
+      "auroc_top50_deg": 0.860117094017094,
+      "auroc_top100_deg": 0.8314714912280702,
+      "mean_sg_top50_deg": 0.9641884016987884,
+      "mean_sg_bottom1000_nondeg": 0.7819271478827695,
+      "sg_enrichment_ratio": 1.2360552929874633
+    },
+    {
+      "dataset": "GSE90063",
+      "spearman_sg_vs_abs_true_lfc": 0.11032925258231314,
+      "auroc_top50_deg": 0.655234188034188,
+      "auroc_top100_deg": 0.623378947368421,
+      "mean_sg_top50_deg": 0.34708017990050055,
+      "mean_sg_bottom1000_nondeg": 0.2540760214831947,
+      "sg_enrichment_ratio": 1.408344802958333
+    },
+    {
+      "dataset": "Norman19_Reverse",
+      "spearman_sg_vs_abs_true_lfc": 0.15659376754844187,
+      "auroc_top50_deg": 0.7528676923076922,
+      "auroc_top100_deg": 0.6970115789473684,
+      "mean_sg_top50_deg": 0.929537487727309,
+      "mean_sg_bottom1000_nondeg": 0.8257593962618963,
+      "sg_enrichment_ratio": 1.1262673609481986
+    }
+  ],
+  "deg_recovery_by_dataset_and_arm": [
+    {
+      "dataset": "GSE211862",
+      "arm": "Arm0_GPerturb_Orig",
+      "deg_top50_precision": 0.44333333333333336,
+      "deg_top50_spearman": 0.6169747899159663,
+      "deg_top50_sign_acc": 0.8650000000000001,
+      "deg_top100_precision": 0.45083333333333336,
+      "deg_top100_spearman": 0.6075107510751074
+    },
+    {
+      "dataset": "GSE211862",
+      "arm": "Arm1_BaiZe_Orig",
+      "deg_top50_precision": 0.505,
+      "deg_top50_spearman": 0.6573429371748699,
+      "deg_top50_sign_acc": 0.8966666666666666,
+      "deg_top100_precision": 0.5033333333333333,
+      "deg_top100_spearman": 0.6748574857485748
+    },
+    {
+      "dataset": "GSE211862",
+      "arm": "Ours_Sobol_EB_ICM_M1M2M3",
+      "deg_top50_precision": 0.47,
+      "deg_top50_spearman": 0.6872829131652661,
+      "deg_top50_sign_acc": 0.9216666666666667,
+      "deg_top100_precision": 0.5125000000000001,
+      "deg_top100_spearman": 0.6886538653865385
+    },
+    {
+      "dataset": "GSE90063",
+      "arm": "Arm0_GPerturb_Orig",
+      "deg_top50_precision": 0.09999999999999999,
+      "deg_top50_spearman": 0.565594237695078,
+      "deg_top50_sign_acc": 0.815,
+      "deg_top100_precision": 0.17166666666666666,
+      "deg_top100_spearman": 0.5865516551655164
+    },
+    {
+      "dataset": "GSE90063",
+      "arm": "Arm1_BaiZe_Orig",
+      "deg_top50_precision": 0.20333333333333334,
+      "deg_top50_spearman": 0.664673869547819,
+      "deg_top50_sign_acc": 0.93,
+      "deg_top100_precision": 0.2658333333333333,
+      "deg_top100_spearman": 0.7195439543954394
+    },
+    {
+      "dataset": "GSE90063",
+      "arm": "Ours_Sobol_EB_ICM_M1M2M3",
+      "deg_top50_precision": 0.19499999999999998,
+      "deg_top50_spearman": 0.6568067226890756,
+      "deg_top50_sign_acc": 0.94,
+      "deg_top100_precision": 0.26166666666666666,
+      "deg_top100_spearman": 0.7175987598759875
+    },
+    {
+      "dataset": "Norman19_Reverse",
+      "arm": "Ours_Sobol_EB_ICM_M1M2M3",
+      "deg_top50_precision": 0.528,
+      "deg_top50_spearman": 0.8511916766706682,
+      "deg_top50_sign_acc": 0.9786666666666667,
+      "deg_top100_precision": 0.5553333333333333,
+      "deg_top100_spearman": 0.8331929192919291
+    }
+  ],
+  "elapsed_sec": 26.15
+}

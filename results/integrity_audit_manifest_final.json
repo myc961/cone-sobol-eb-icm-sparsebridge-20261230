@@ -1,0 +1,165 @@
+{
+  "status": "FINAL_VERIFIED_ALL_CLEAN",
+  "timestamp": "2026-12-30T07:06:22+08:00",
+  "total_benchmarks": 8,
+  "total_directions": 126,
+  "total_official_scored_rows_stages_C_to_F6": 4752,
+  "total_synthetic_theory_trials": 560,
+  "total_bio_interpretability_dirs": 39,
+  "audit_denied_count_sum": 0,
+  "norman19_cone_meta": {
+    "Reverse_Single": {
+      "le_epi": 0.05,
+      "lm": 0.0001,
+      "gamma": 0.5,
+      "beta": 0.3,
+      "r": 32,
+      "val_cos": 0.7858954376342766,
+      "n_active_cone": 90
+    },
+    "Forward_Combo": {
+      "le_epi": 0.05,
+      "lm": 0.0001,
+      "gamma": 0.5,
+      "beta": 0.3,
+      "r": 32,
+      "val_cos": 0.8727490809803005,
+      "n_active_cone": 86
+    }
+  },
+  "norman19_cone_comparison": [
+    {
+      "task": "Reverse_Single",
+      "n_groups": 45,
+      "StageD1_M1_Cos": 0.8205292754219763,
+      "Cone_Prop4_M1_Cos": 0.8219816683120089,
+      "delta_Cos": 0.0014523928900325167,
+      "wilcoxon_p": 0.20831439333193202,
+      "StageD1_M1_RMSE": 0.04587894012521836,
+      "Cone_Prop4_M1_RMSE": 0.04618503543450099,
+      "Cone_Prop4_M1_MMD": 0.6744470384385851
+    },
+    {
+      "task": "Forward_Combo",
+      "n_groups": 81,
+      "StageD1_M1_Cos": 0.86096890117041,
+      "Cone_Prop4_M1_Cos": 0.8598162133992641,
+      "delta_Cos": -0.0011526877711458172,
+      "wilcoxon_p": 0.18194256989316804,
+      "StageD1_M1_RMSE": 0.05430005747938489,
+      "Cone_Prop4_M1_RMSE": 0.054355827744449775,
+      "Cone_Prop4_M1_MMD": 1.168510083799009
+    }
+  ],
+  "artifacts": [
+    {
+      "path": "E:\\virtual organ\\工作文件_20260927\\纯原版LA_v2_主线v13_顶刊冲刺\\Stage1_15方向可行性初筛_20261229\\eval\\feasibility_15dirs_ranking_by_dataset.csv",
+      "exists": true,
+      "bytes": 8569,
+      "sha256": "2bd1288449e0e6f11305d8e8175d7192771794bfd5402fb68b14264b288689e7"
+    },
+    {
+      "path": "E:\\virtual organ\\工作文件_20260927\\纯原版LA_v2_主线v13_顶刊冲刺\\Stage2_多范式决赛_8折3籽_20261229\\v2_clean\\eval\\stageB_v2_summary_by_dataset.csv",
+      "exists": true,
+      "bytes": 3445,
+      "sha256": "2ce3684509d4cd032f962d2e581618f07968b5205cda1b3c3026ce073ac99117"
+    },
+    {
+      "path": "E:\\virtual organ\\工作文件_20260927\\纯原版LA_v2_主线v13_顶刊冲刺\\Stage3_全24方向6籽跨范式主表_20261229\\v3_real_144\\eval_official_ctx\\eval\\stageC_full_1152_groups.csv",
+      "exists": true,
+      "bytes": 502079,
+      "sha256": "f94b09f843e6564f437897e541ac5b06fec19ae97ac8234be2b1cd76a767dd37"
+    },
+    {
+      "path": "E:\\virtual organ\\工作文件_20260927\\纯原版LA_v2_主线v13_顶刊冲刺\\Stage4_Norman19第三方外部验证_20261230\\v2_official_real\\eval\\norman19_stageD_882_groups.csv",
+      "exists": true,
+      "bytes": 224646,
+      "sha256": "7f99ea91d2038a04c160bae42452f56c652d95b900e8d06566e1fa0816afd372"
+    },
+    {
+      "path": "E:\\virtual organ\\工作文件_20260927\\纯原版LA_v2_主线v13_顶刊冲刺\\Stage4B_六背景84向泛化验证_20261230\\eval\\stageD2_60dir3seed_1260_groups.csv",
+      "exists": true,
+      "bytes": 280154,
+      "sha256": "a47dc2192f7884f3aa0368db22092df6b33ded6c40aad4cb25bc60bd97d11a87"
+    },
+    {
+      "path": "E:\\virtual organ\\工作文件_20260927\\纯原版LA_v2_主线v13_顶刊冲刺\\Stage5_理论仿真与生物可解释性_20261230\\v2_complete\\eval\\e1_theorem_verification.json",
+      "exists": true,
+      "bytes": 2182,
+      "sha256": "4b236c4e7f3225862955f7c47d2fa601e4a94df69ee1ca11fd6618b3b200539e"
+    },
+    {
+      "path": "E:\\virtual organ\\工作文件_20260927\\纯原版LA_v2_主线v13_顶刊冲刺\\Stage5_理论仿真与生物可解释性_20261230\\v2_complete\\eval\\e2a_ablation_1008_groups.csv",
+      "exists": true,
+      "bytes": 431812,
+      "sha256": "79fa49781c4aba73beb897dc4943f3cd645255359c70041b7c5cc8ec6b4af3ea"
+    },
+    {
+      "path": "E:\\virtual organ\\工作文件_20260927\\纯原版LA_v2_主线v13_顶刊冲刺\\Stage5_理论仿真与生物可解释性_20261230\\v2_complete\\eval\\e3_summary.json",
+      "exists": true,
+      "bytes": 3499,
+      "sha256": "b8eaf6c3967895cd47824120d0b943aa08169d719cb9b845b534a1b8261e9a72"
+    },
+    {
+      "path": "E:\\virtual organ\\工作文件_20260927\\纯原版LA_v2_主线v13_顶刊冲刺\\Stage6_Rebuttal与顶刊图表审计_20261230\\eval\\f1_cone_rebuttal_144_groups.csv",
+      "exists": true,
+      "bytes": 65840,
+      "sha256": "20e34c865a93953ce3b90e7dd40749b5ab2f8d8769634d4d6a9eac8acc23278f"
+    },
+    {
+      "path": "E:\\virtual organ\\工作文件_20260927\\纯原版LA_v2_主线v13_顶刊冲刺\\Stage6_Rebuttal与顶刊图表审计_20261230\\eval\\f2_sensitivity_and_runtime.csv",
+      "exists": true,
+      "bytes": 25550,
+      "sha256": "0a685651812fa5999c78750453bdbb79857172b0b17709253ded72ee44693243"
+    },
+    {
+      "path": "E:\\virtual organ\\工作文件_20260927\\纯原版LA_v2_主线v13_顶刊冲刺\\Stage6_Rebuttal与顶刊图表审计_20261230\\eval\\f3_cross_seed_stability_6seeds.csv",
+      "exists": true,
+      "bytes": 2341,
+      "sha256": "1c521201dd4554d6aade2e95abf9c2526d715494bc41ecd1c2552279ad731f44"
+    },
+    {
+      "path": "E:\\virtual organ\\工作文件_20260927\\纯原版LA_v2_主线v13_顶刊冲刺\\Stage6_Rebuttal与顶刊图表审计_20261230\\eval\\f5_cone_4bg_180_groups.csv",
+      "exists": true,
+      "bytes": 38170,
+      "sha256": "496d453537e3fffc8b615ff79af894e1b5d45d8895e4761337b6520422be8f5a"
+    },
+    {
+      "path": "E:\\virtual organ\\工作文件_20260927\\纯原版LA_v2_主线v13_顶刊冲刺\\Stage6_Rebuttal与顶刊图表审计_20261230\\eval\\f6_norman19_cone_126_groups.csv",
+      "exists": true,
+      "bytes": 19617,
+      "sha256": "e22763f0fa929c3d2a00aeb145877cd892bad0e12f1721357ebb148258f51fe4"
+    },
+    {
+      "path": "E:\\virtual organ\\工作文件_20260927\\纯原版LA_v2_主线v13_顶刊冲刺\\Stage6_Rebuttal与顶刊图表审计_20261230\\eval\\master_8benchmarks_126dirs.csv",
+      "exists": true,
+      "bytes": 7846,
+      "sha256": "0b21449f4884a20a32943b61c708c3a00855b1760f73fcb0839f962f90cd258a"
+    },
+    {
+      "path": "E:\\virtual organ\\工作文件_20260927\\纯原版LA_v2_主线v13_顶刊冲刺\\Stage6_Rebuttal与顶刊图表审计_20261230\\figures\\fig1_theory_verification.png",
+      "exists": true,
+      "bytes": 288320,
+      "sha256": "ce8f824238fc508120eed93f7e2261dd72886ee9de190350d07014ea2e686fc4"
+    },
+    {
+      "path": "E:\\virtual organ\\工作文件_20260927\\纯原版LA_v2_主线v13_顶刊冲刺\\Stage6_Rebuttal与顶刊图表审计_20261230\\figures\\fig2_8benchmark_pareto.png",
+      "exists": true,
+      "bytes": 265587,
+      "sha256": "04220005c39f59bc3d4c90f2c20cdb24b1d1511bf0d6374fb67781f5798290e2"
+    },
+    {
+      "path": "E:\\virtual organ\\工作文件_20260927\\纯原版LA_v2_主线v13_顶刊冲刺\\Stage6_Rebuttal与顶刊图表审计_20261230\\figures\\fig3_ablation_and_rebuttal.png",
+      "exists": true,
+      "bytes": 334637,
+      "sha256": "eeb5607c82f92dc476b8314b728760f579e4658df9b2304fa32e977fa971d4d1"
+    },
+    {
+      "path": "E:\\virtual organ\\工作文件_20260927\\纯原版LA_v2_主线v13_顶刊冲刺\\Stage6_Rebuttal与顶刊图表审计_20261230\\figures\\fig4_bio_interpretability.png",
+      "exists": true,
+      "bytes": 279723,
+      "sha256": "d828c91b98c58cf95b88577f4118ce1d91a569b10b388f00972cab67d0991909"
+    }
+  ],
+  "elapsed_sec": 90.64
+}

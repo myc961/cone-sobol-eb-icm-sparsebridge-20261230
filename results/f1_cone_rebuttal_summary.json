@@ -1,0 +1,574 @@
+{
+  "status": "COMPLETE",
+  "rows": 144,
+  "audit_denied_count": 0,
+  "gse211862_by_dir": {
+    "panel1__GSE211862_Ascl1": {
+      "Cone_M1": 0.7373349373185439,
+      "StageC_M1": 0.6537990399078657,
+      "StageC_Arm1": 0.8583076927302534,
+      "delta_vs_M1": 0.08353589741067824,
+      "delta_vs_Arm1": -0.12097275541170949
+    },
+    "panel1__GSE211862_Myod1": {
+      "Cone_M1": 0.9419877026113275,
+      "StageC_M1": 0.9327240606832765,
+      "StageC_Arm1": 0.9273757604083689,
+      "delta_vs_M1": 0.009263641928050959,
+      "delta_vs_Arm1": 0.014611942202958583
+    },
+    "panel1__GSE211862_Pou5f1": {
+      "Cone_M1": -0.0486266746108382,
+      "StageC_M1": -0.04503537596962587,
+      "StageC_Arm1": -0.0097664744357567,
+      "delta_vs_M1": -0.003591298641212333,
+      "delta_vs_Arm1": -0.0388602001750815
+    },
+    "panel2__GSE211862_Ascl1": {
+      "Cone_M1": 0.8805764464262418,
+      "StageC_M1": 0.8882032123010482,
+      "StageC_Arm1": 0.8876844471428308,
+      "delta_vs_M1": -0.007626765874806374,
+      "delta_vs_Arm1": -0.0071080007165890136
+    },
+    "panel2__GSE211862_Hnf1a": {
+      "Cone_M1": 0.7019057062139941,
+      "StageC_M1": 0.7520323061060189,
+      "StageC_Arm1": 0.7234507778261702,
+      "delta_vs_M1": -0.05012659989202484,
+      "delta_vs_Arm1": -0.021545071612176114
+    },
+    "panel2__GSE211862_Pou5f1": {
+      "Cone_M1": 0.2932263976829842,
+      "StageC_M1": 0.35654553923434823,
+      "StageC_Arm1": 0.14132592642048902,
+      "delta_vs_M1": -0.06331914155136403,
+      "delta_vs_Arm1": 0.15190047126249517
+    },
+    "panel3__GSE211862_Hnf1a": {
+      "Cone_M1": 0.639859660778304,
+      "StageC_M1": 0.4947087227911235,
+      "StageC_Arm1": 0.6568431621510563,
+      "delta_vs_M1": 0.14515093798718054,
+      "delta_vs_Arm1": -0.016983501372752285
+    },
+    "panel3__GSE211862_Myod1": {
+      "Cone_M1": 0.9373079003328778,
+      "StageC_M1": 0.936978717453469,
+      "StageC_Arm1": 0.9423319273074241,
+      "delta_vs_M1": 0.0003291828794088625,
+      "delta_vs_Arm1": -0.005024026974546292
+    },
+    "panel3__GSE211862_Pou5f1": {
+      "Cone_M1": 0.2991384600503665,
+      "StageC_M1": 0.23278504751765552,
+      "StageC_Arm1": 0.21077394313328615,
+      "delta_vs_M1": 0.06635341253271096,
+      "delta_vs_Arm1": 0.08836451691708033
+    },
+    "panel4__GSE211862_Ascl1": {
+      "Cone_M1": 0.7813649518036511,
+      "StageC_M1": 0.6993706456813628,
+      "StageC_Arm1": 0.8142102790794716,
+      "delta_vs_M1": 0.08199430612228831,
+      "delta_vs_Arm1": -0.03284532727582057
+    },
+    "panel4__GSE211862_Hnf1a": {
+      "Cone_M1": 0.3523032074342538,
+      "StageC_M1": 0.4130879688060245,
+      "StageC_Arm1": 0.3294751062866576,
+      "delta_vs_M1": -0.06078476137177069,
+      "delta_vs_Arm1": 0.022828101147596203
+    },
+    "panel4__GSE211862_Myod1": {
+      "Cone_M1": 0.9254251059645228,
+      "StageC_M1": 0.9255551504750389,
+      "StageC_Arm1": 0.8868118081095616,
+      "delta_vs_M1": -0.0001300445105161252,
+      "delta_vs_Arm1": 0.03861329785496115
+    }
+  },
+  "tests": [
+    {
+      "dataset": "GSE90063_12",
+      "metric": "cosine_logfc",
+      "arm_a": "M1_Cone_Sobol_EB_ICM",
+      "arm_b": "StageC_Arm0",
+      "delta_mean": 0.11736236139021797,
+      "wilcoxon_p_group": 1.658751802376398e-13,
+      "wilcoxon_p_dir": 0.00048828125,
+      "perm_p_10000_dir": 0.0005999400059994001
+    },
+    {
+      "dataset": "GSE90063_12",
+      "metric": "rmse",
+      "arm_a": "M1_Cone_Sobol_EB_ICM",
+      "arm_b": "StageC_Arm0",
+      "delta_mean": -0.0368046364229586,
+      "wilcoxon_p_group": 1.658751802376398e-13,
+      "wilcoxon_p_dir": 0.00048828125,
+      "perm_p_10000_dir": 0.0005999400059994001
+    },
+    {
+      "dataset": "GSE90063_12",
+      "metric": "mmd_pca",
+      "arm_a": "M1_Cone_Sobol_EB_ICM",
+      "arm_b": "StageC_Arm0",
+      "delta_mean": -5.420624706480238,
+      "wilcoxon_p_group": 1.658751802376398e-13,
+      "wilcoxon_p_dir": 0.00048828125,
+      "perm_p_10000_dir": 0.0005999400059994001
+    },
+    {
+      "dataset": "GSE90063_12",
+      "metric": "cosine_logfc",
+      "arm_a": "M1_Cone_Sobol_EB_ICM",
+      "arm_b": "StageC_Arm1",
+      "delta_mean": 0.5499085511773968,
+      "wilcoxon_p_group": 1.658751802376398e-13,
+      "wilcoxon_p_dir": 0.00048828125,
+      "perm_p_10000_dir": 0.0005999400059994001
+    },
+    {
+      "dataset": "GSE90063_12",
+      "metric": "rmse",
+      "arm_a": "M1_Cone_Sobol_EB_ICM",
+      "arm_b": "StageC_Arm1",
+      "delta_mean": -0.039478245708677466,
+      "wilcoxon_p_group": 1.658751802376398e-13,
+      "wilcoxon_p_dir": 0.00048828125,
+      "perm_p_10000_dir": 0.0005999400059994001
+    },
+    {
+      "dataset": "GSE90063_12",
+      "metric": "mmd_pca",
+      "arm_a": "M1_Cone_Sobol_EB_ICM",
+      "arm_b": "StageC_Arm1",
+      "delta_mean": -0.10061337077428423,
+      "wilcoxon_p_group": 1.658751802376398e-13,
+      "wilcoxon_p_dir": 0.00048828125,
+      "perm_p_10000_dir": 0.0005999400059994001
+    },
+    {
+      "dataset": "GSE90063_12",
+      "metric": "cosine_logfc",
+      "arm_a": "M1_Cone_Sobol_EB_ICM",
+      "arm_b": "StageC_M1",
+      "delta_mean": 0.011303312739120573,
+      "wilcoxon_p_group": 1.658751802376398e-13,
+      "wilcoxon_p_dir": 0.00048828125,
+      "perm_p_10000_dir": 0.0005999400059994001
+    },
+    {
+      "dataset": "GSE90063_12",
+      "metric": "rmse",
+      "arm_a": "M1_Cone_Sobol_EB_ICM",
+      "arm_b": "StageC_M1",
+      "delta_mean": -0.0016826489526364117,
+      "wilcoxon_p_group": 2.30579944413374e-12,
+      "wilcoxon_p_dir": 0.00146484375,
+      "perm_p_10000_dir": 0.0017998200179982
+    },
+    {
+      "dataset": "GSE90063_12",
+      "metric": "mmd_pca",
+      "arm_a": "M1_Cone_Sobol_EB_ICM",
+      "arm_b": "StageC_M1",
+      "delta_mean": -0.004011998100886253,
+      "wilcoxon_p_group": 0.01251770625372322,
+      "wilcoxon_p_dir": 0.2333984375,
+      "perm_p_10000_dir": 0.13758624137586242
+    },
+    {
+      "dataset": "GSE90063_12",
+      "metric": "cosine_logfc",
+      "arm_a": "M1_Cone_Sobol_EB_ICM",
+      "arm_b": "StageC_Arm5",
+      "delta_mean": 0.11734367756679455,
+      "wilcoxon_p_group": 1.658751802376398e-13,
+      "wilcoxon_p_dir": 0.00048828125,
+      "perm_p_10000_dir": 0.0005999400059994001
+    },
+    {
+      "dataset": "GSE90063_12",
+      "metric": "rmse",
+      "arm_a": "M1_Cone_Sobol_EB_ICM",
+      "arm_b": "StageC_Arm5",
+      "delta_mean": -0.036804538737568546,
+      "wilcoxon_p_group": 1.658751802376398e-13,
+      "wilcoxon_p_dir": 0.00048828125,
+      "perm_p_10000_dir": 0.0005999400059994001
+    },
+    {
+      "dataset": "GSE90063_12",
+      "metric": "mmd_pca",
+      "arm_a": "M1_Cone_Sobol_EB_ICM",
+      "arm_b": "StageC_Arm5",
+      "delta_mean": -0.15208723809983993,
+      "wilcoxon_p_group": 1.658751802376398e-13,
+      "wilcoxon_p_dir": 0.00048828125,
+      "perm_p_10000_dir": 0.0005999400059994001
+    },
+    {
+      "dataset": "GSE90063_P2P4_9",
+      "metric": "cosine_logfc",
+      "arm_a": "M1_Cone_Sobol_EB_ICM",
+      "arm_b": "StageC_Arm0",
+      "delta_mean": 0.11717622080660771,
+      "wilcoxon_p_group": 1.6256984569330967e-10,
+      "wilcoxon_p_dir": 0.00390625,
+      "perm_p_10000_dir": 0.0045995400459954
+    },
+    {
+      "dataset": "GSE90063_P2P4_9",
+      "metric": "rmse",
+      "arm_a": "M1_Cone_Sobol_EB_ICM",
+      "arm_b": "StageC_Arm0",
+      "delta_mean": -0.037797332085944955,
+      "wilcoxon_p_group": 1.6256984569330967e-10,
+      "wilcoxon_p_dir": 0.00390625,
+      "perm_p_10000_dir": 0.0045995400459954
+    },
+    {
+      "dataset": "GSE90063_P2P4_9",
+      "metric": "mmd_pca",
+      "arm_a": "M1_Cone_Sobol_EB_ICM",
+      "arm_b": "StageC_Arm0",
+      "delta_mean": -5.432677503616092,
+      "wilcoxon_p_group": 1.6256984569330967e-10,
+      "wilcoxon_p_dir": 0.00390625,
+      "perm_p_10000_dir": 0.0045995400459954
+    },
+    {
+      "dataset": "GSE90063_P2P4_9",
+      "metric": "cosine_logfc",
+      "arm_a": "M1_Cone_Sobol_EB_ICM",
+      "arm_b": "StageC_Arm1",
+      "delta_mean": 0.5483172100652638,
+      "wilcoxon_p_group": 1.6256984569330967e-10,
+      "wilcoxon_p_dir": 0.00390625,
+      "perm_p_10000_dir": 0.0045995400459954
+    },
+    {
+      "dataset": "GSE90063_P2P4_9",
+      "metric": "rmse",
+      "arm_a": "M1_Cone_Sobol_EB_ICM",
+      "arm_b": "StageC_Arm1",
+      "delta_mean": -0.03949879592767464,
+      "wilcoxon_p_group": 1.6256984569330967e-10,
+      "wilcoxon_p_dir": 0.00390625,
+      "perm_p_10000_dir": 0.0045995400459954
+    },
+    {
+      "dataset": "GSE90063_P2P4_9",
+      "metric": "mmd_pca",
+      "arm_a": "M1_Cone_Sobol_EB_ICM",
+      "arm_b": "StageC_Arm1",
+      "delta_mean": -0.10380742915723688,
+      "wilcoxon_p_group": 1.6256984569330967e-10,
+      "wilcoxon_p_dir": 0.00390625,
+      "perm_p_10000_dir": 0.0045995400459954
+    },
+    {
+      "dataset": "GSE90063_P2P4_9",
+      "metric": "cosine_logfc",
+      "arm_a": "M1_Cone_Sobol_EB_ICM",
+      "arm_b": "StageC_M1",
+      "delta_mean": 0.00862802851475736,
+      "wilcoxon_p_group": 1.6256984569330967e-10,
+      "wilcoxon_p_dir": 0.00390625,
+      "perm_p_10000_dir": 0.0045995400459954
+    },
+    {
+      "dataset": "GSE90063_P2P4_9",
+      "metric": "rmse",
+      "arm_a": "M1_Cone_Sobol_EB_ICM",
+      "arm_b": "StageC_M1",
+      "delta_mean": -0.001338055564297525,
+      "wilcoxon_p_group": 5.156761527082656e-09,
+      "wilcoxon_p_dir": 0.01171875,
+      "perm_p_10000_dir": 0.012998700129987
+    },
+    {
+      "dataset": "GSE90063_P2P4_9",
+      "metric": "mmd_pca",
+      "arm_a": "M1_Cone_Sobol_EB_ICM",
+      "arm_b": "StageC_M1",
+      "delta_mean": -0.0034611969397812165,
+      "wilcoxon_p_group": 0.11609794095275623,
+      "wilcoxon_p_dir": 0.49609375,
+      "perm_p_10000_dir": 0.3477652234776522
+    },
+    {
+      "dataset": "GSE90063_P2P4_9",
+      "metric": "cosine_logfc",
+      "arm_a": "M1_Cone_Sobol_EB_ICM",
+      "arm_b": "StageC_Arm5",
+      "delta_mean": 0.1171513086294796,
+      "wilcoxon_p_group": 1.6256984569330967e-10,
+      "wilcoxon_p_dir": 0.00390625,
+      "perm_p_10000_dir": 0.0045995400459954
+    },
+    {
+      "dataset": "GSE90063_P2P4_9",
+      "metric": "rmse",
+      "arm_a": "M1_Cone_Sobol_EB_ICM",
+      "arm_b": "StageC_Arm5",
+      "delta_mean": -0.03779720211470564,
+      "wilcoxon_p_group": 1.6256984569330967e-10,
+      "wilcoxon_p_dir": 0.00390625,
+      "perm_p_10000_dir": 0.0045995400459954
+    },
+    {
+      "dataset": "GSE90063_P2P4_9",
+      "metric": "mmd_pca",
+      "arm_a": "M1_Cone_Sobol_EB_ICM",
+      "arm_b": "StageC_Arm5",
+      "delta_mean": -0.16097524431016713,
+      "wilcoxon_p_group": 1.6256984569330967e-10,
+      "wilcoxon_p_dir": 0.00390625,
+      "perm_p_10000_dir": 0.0045995400459954
+    },
+    {
+      "dataset": "GSE211862_12",
+      "metric": "cosine_logfc",
+      "arm_a": "M1_Cone_Sobol_EB_ICM",
+      "arm_b": "StageC_Arm0",
+      "delta_mean": 0.0993934605290213,
+      "wilcoxon_p_group": 6.318473549011854e-09,
+      "wilcoxon_p_dir": 0.01220703125,
+      "perm_p_10000_dir": 0.004999500049995001
+    },
+    {
+      "dataset": "GSE211862_12",
+      "metric": "rmse",
+      "arm_a": "M1_Cone_Sobol_EB_ICM",
+      "arm_b": "StageC_Arm0",
+      "delta_mean": -0.042353725474741685,
+      "wilcoxon_p_group": 5.179546347702927e-11,
+      "wilcoxon_p_dir": 0.0009765625,
+      "perm_p_10000_dir": 0.0010998900109989002
+    },
+    {
+      "dataset": "GSE211862_12",
+      "metric": "mmd_pca",
+      "arm_a": "M1_Cone_Sobol_EB_ICM",
+      "arm_b": "StageC_Arm0",
+      "delta_mean": -6.241979294353062,
+      "wilcoxon_p_group": 1.658751802376398e-13,
+      "wilcoxon_p_dir": 0.00048828125,
+      "perm_p_10000_dir": 0.0005999400059994001
+    },
+    {
+      "dataset": "GSE211862_12",
+      "metric": "cosine_logfc",
+      "arm_a": "M1_Cone_Sobol_EB_ICM",
+      "arm_b": "StageC_Arm1",
+      "delta_mean": 0.006081620487201346,
+      "wilcoxon_p_group": 0.8267621866861048,
+      "wilcoxon_p_dir": 1.0,
+      "perm_p_10000_dir": 0.7838216178382161
+    },
+    {
+      "dataset": "GSE211862_12",
+      "metric": "rmse",
+      "arm_a": "M1_Cone_Sobol_EB_ICM",
+      "arm_b": "StageC_Arm1",
+      "delta_mean": 0.005251573812630486,
+      "wilcoxon_p_group": 0.30444876113161645,
+      "wilcoxon_p_dir": 0.85009765625,
+      "perm_p_10000_dir": 0.42505749425057493
+    },
+    {
+      "dataset": "GSE211862_12",
+      "metric": "mmd_pca",
+      "arm_a": "M1_Cone_Sobol_EB_ICM",
+      "arm_b": "StageC_Arm1",
+      "delta_mean": 0.1213221549987793,
+      "wilcoxon_p_group": 0.00019013441215643204,
+      "wilcoxon_p_dir": 0.06396484375,
+      "perm_p_10000_dir": 0.058994100589941006
+    },
+    {
+      "dataset": "GSE211862_12",
+      "metric": "cosine_logfc",
+      "arm_a": "M1_Cone_Sobol_EB_ICM",
+      "arm_b": "StageC_M1",
+      "delta_mean": 0.016754063918218622,
+      "wilcoxon_p_group": 0.07253557238727656,
+      "wilcoxon_p_dir": 0.4697265625,
+      "perm_p_10000_dir": 0.37996200379962003
+    },
+    {
+      "dataset": "GSE211862_12",
+      "metric": "rmse",
+      "arm_a": "M1_Cone_Sobol_EB_ICM",
+      "arm_b": "StageC_M1",
+      "delta_mean": 0.001096776065727116,
+      "wilcoxon_p_group": 0.3486799588145616,
+      "wilcoxon_p_dir": 0.4697265625,
+      "perm_p_10000_dir": 0.5563443655634437
+    },
+    {
+      "dataset": "GSE211862_12",
+      "metric": "mmd_pca",
+      "arm_a": "M1_Cone_Sobol_EB_ICM",
+      "arm_b": "StageC_M1",
+      "delta_mean": 0.016030073165893565,
+      "wilcoxon_p_group": 0.45207094822798677,
+      "wilcoxon_p_dir": 0.4697265625,
+      "perm_p_10000_dir": 0.42725727427257276
+    },
+    {
+      "dataset": "GSE211862_12",
+      "metric": "cosine_logfc",
+      "arm_a": "M1_Cone_Sobol_EB_ICM",
+      "arm_b": "StageC_Arm5",
+      "delta_mean": 0.07870679934249147,
+      "wilcoxon_p_group": 2.2915765556711745e-07,
+      "wilcoxon_p_dir": 0.01611328125,
+      "perm_p_10000_dir": 0.0081991800819918
+    },
+    {
+      "dataset": "GSE211862_12",
+      "metric": "rmse",
+      "arm_a": "M1_Cone_Sobol_EB_ICM",
+      "arm_b": "StageC_Arm5",
+      "delta_mean": -0.04158377450787355,
+      "wilcoxon_p_group": 5.5844332913251907e-11,
+      "wilcoxon_p_dir": 0.0009765625,
+      "perm_p_10000_dir": 0.0010998900109989002
+    },
+    {
+      "dataset": "GSE211862_12",
+      "metric": "mmd_pca",
+      "arm_a": "M1_Cone_Sobol_EB_ICM",
+      "arm_b": "StageC_Arm5",
+      "delta_mean": -0.22159830729166666,
+      "wilcoxon_p_group": 1.17199923092541e-05,
+      "wilcoxon_p_dir": 0.04248046875,
+      "perm_p_10000_dir": 0.036896310368963105
+    },
+    {
+      "dataset": "ALL_24",
+      "metric": "cosine_logfc",
+      "arm_a": "M1_Cone_Sobol_EB_ICM",
+      "arm_b": "StageC_Arm0",
+      "delta_mean": 0.10837791095961963,
+      "wilcoxon_p_group": 3.2924662624833364e-21,
+      "wilcoxon_p_dir": 6.556510925292969e-06,
+      "perm_p_10000_dir": 0.00019998000199980003
+    },
+    {
+      "dataset": "ALL_24",
+      "metric": "rmse",
+      "arm_a": "M1_Cone_Sobol_EB_ICM",
+      "arm_b": "StageC_Arm0",
+      "delta_mean": -0.039579180948850136,
+      "wilcoxon_p_group": 9.611262544559433e-23,
+      "wilcoxon_p_dir": 2.384185791015625e-07,
+      "perm_p_10000_dir": 9.999000099990002e-05
+    },
+    {
+      "dataset": "ALL_24",
+      "metric": "mmd_pca",
+      "arm_a": "M1_Cone_Sobol_EB_ICM",
+      "arm_b": "StageC_Arm0",
+      "delta_mean": -5.83130200041665,
+      "wilcoxon_p_group": 2.2259158724964484e-25,
+      "wilcoxon_p_dir": 1.1920928955078125e-07,
+      "perm_p_10000_dir": 9.999000099990002e-05
+    },
+    {
+      "dataset": "ALL_24",
+      "metric": "cosine_logfc",
+      "arm_a": "M1_Cone_Sobol_EB_ICM",
+      "arm_b": "StageC_Arm1",
+      "delta_mean": 0.27799508583229904,
+      "wilcoxon_p_group": 3.617088117278222e-15,
+      "wilcoxon_p_dir": 0.0008462667465209961,
+      "perm_p_10000_dir": 0.00039996000399960006
+    },
+    {
+      "dataset": "ALL_24",
+      "metric": "rmse",
+      "arm_a": "M1_Cone_Sobol_EB_ICM",
+      "arm_b": "StageC_Arm1",
+      "delta_mean": -0.017113335948023486,
+      "wilcoxon_p_group": 5.027583559459407e-10,
+      "wilcoxon_p_dir": 0.004810690879821777,
+      "perm_p_10000_dir": 0.006299370062993701
+    },
+    {
+      "dataset": "ALL_24",
+      "metric": "mmd_pca",
+      "arm_a": "M1_Cone_Sobol_EB_ICM",
+      "arm_b": "StageC_Arm1",
+      "delta_mean": 0.010354392112247542,
+      "wilcoxon_p_group": 0.038444105314423445,
+      "wilcoxon_p_dir": 0.5087660551071167,
+      "perm_p_10000_dir": 0.8062193780621938
+    },
+    {
+      "dataset": "ALL_24",
+      "metric": "cosine_logfc",
+      "arm_a": "M1_Cone_Sobol_EB_ICM",
+      "arm_b": "StageC_M1",
+      "delta_mean": 0.014028688328669596,
+      "wilcoxon_p_group": 1.448560416819928e-07,
+      "wilcoxon_p_dir": 0.024863600730895996,
+      "perm_p_10000_dir": 0.14108589141085892
+    },
+    {
+      "dataset": "ALL_24",
+      "metric": "rmse",
+      "arm_a": "M1_Cone_Sobol_EB_ICM",
+      "arm_b": "StageC_M1",
+      "delta_mean": -0.00029293644345464783,
+      "wilcoxon_p_group": 0.0066827360607706315,
+      "wilcoxon_p_dir": 0.3902466297149658,
+      "perm_p_10000_dir": 0.7633236676332367
+    },
+    {
+      "dataset": "ALL_24",
+      "metric": "mmd_pca",
+      "arm_a": "M1_Cone_Sobol_EB_ICM",
+      "arm_b": "StageC_M1",
+      "delta_mean": 0.006009037532503657,
+      "wilcoxon_p_group": 0.47895887615367183,
+      "wilcoxon_p_dir": 0.9888126850128174,
+      "perm_p_10000_dir": 0.5591440855914409
+    },
+    {
+      "dataset": "ALL_24",
+      "metric": "cosine_logfc",
+      "arm_a": "M1_Cone_Sobol_EB_ICM",
+      "arm_b": "StageC_Arm5",
+      "delta_mean": 0.09802523845464302,
+      "wilcoxon_p_group": 6.251174285188769e-20,
+      "wilcoxon_p_dir": 1.633167266845703e-05,
+      "perm_p_10000_dir": 0.00019998000199980003
+    },
+    {
+      "dataset": "ALL_24",
+      "metric": "rmse",
+      "arm_a": "M1_Cone_Sobol_EB_ICM",
+      "arm_b": "StageC_Arm5",
+      "delta_mean": -0.03919415662272105,
+      "wilcoxon_p_group": 1.0198528170286237e-22,
+      "wilcoxon_p_dir": 2.384185791015625e-07,
+      "perm_p_10000_dir": 9.999000099990002e-05
+    },
+    {
+      "dataset": "ALL_24",
+      "metric": "mmd_pca",
+      "arm_a": "M1_Cone_Sobol_EB_ICM",
+      "arm_b": "StageC_Arm5",
+      "delta_mean": -0.1868427726957533,
+      "wilcoxon_p_group": 3.1837342602173574e-15,
+      "wilcoxon_p_dir": 0.00010764598846435547,
+      "perm_p_10000_dir": 0.0004999500049995
+    }
+  ],
+  "elapsed_sec": 545.13
+}

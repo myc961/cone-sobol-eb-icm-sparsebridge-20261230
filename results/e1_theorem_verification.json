@@ -1,0 +1,67 @@
+{
+  "status": "COMPLETE",
+  "n_trials": 560,
+  "n_regimes": 28,
+  "audit_denied_count": 0,
+  "theorem1_pairwise_total_loglog_slopes": {
+    "0.0": -0.6682431984946698,
+    "0.25": -0.6803354850838615,
+    "0.5": -0.6380102462917349,
+    "1.0": -0.5583784129531579
+  },
+  "theorem1_pairwise_excess_inv_n_fit": {
+    "0.0": {
+      "loglog_slope": -1.050220453728624,
+      "r2_vs_inv_n": 0.9990625809594462,
+      "floor_intercept": 0.01675593280410774
+    },
+    "0.25": {
+      "loglog_slope": -1.0160126634792663,
+      "r2_vs_inv_n": 0.9999237454259032,
+      "floor_intercept": 0.015249114439017969
+    },
+    "0.5": {
+      "loglog_slope": -1.0756702146536758,
+      "r2_vs_inv_n": 0.9981548459902765,
+      "floor_intercept": 0.0198650434471217
+    },
+    "1.0": {
+      "loglog_slope": -1.0545008904559836,
+      "r2_vs_inv_n": 0.9995440886498935,
+      "floor_intercept": 0.02880397881436844
+    }
+  },
+  "theorem1_ols_gauge_blindness": {
+    "mean_iid_val_mse": 0.03217196489293088,
+    "mean_heldout_A_mse": 0.010530750153659557,
+    "heldout_to_val_ratio": 0.32732691922007756
+  },
+  "theorem2_eb_icm_pd_dominance": {
+    "trial_win_rate_vs_all4_mse": 0.875,
+    "trial_win_rate_vs_all4_cos": 0.6875,
+    "regime_wins_vs_all4_mse": "25/28",
+    "regime_wins_vs_all4_cos": "18/28",
+    "mean_mse_by_method": {
+      "Pairwise_Inversion": 0.10386898882233807,
+      "Unconstrained_3Way_OLS": 0.010530750153659557,
+      "Plain_Additive_Ridge": 0.0044632280609314045,
+      "Sobol_Orthogonal_Only": 0.005197240891429194,
+      "Sobol_EB_ICM_PD": 0.0033717631834335876
+    },
+    "mean_cos_by_method": {
+      "Pairwise_Inversion": 0.486307159948809,
+      "Unconstrained_3Way_OLS": 0.7600720200005634,
+      "Plain_Additive_Ridge": 0.9040572808274895,
+      "Sobol_Orthogonal_Only": 0.8948226344967659,
+      "Sobol_EB_ICM_PD": 0.9125426632577429
+    }
+  },
+  "theorem3_kkt_contraction": {
+    "pass_rate": 1.0,
+    "max_contraction_ratio": 0.9097516102762397,
+    "mean_contraction_ratio": 0.9031117039709402,
+    "max_neg_after": 0,
+    "max_mean_drift": 5.773159728050814e-15
+  },
+  "elapsed_sec": 43.05
+}
