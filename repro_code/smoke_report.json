@@ -1,0 +1,242 @@
+{
+  "status": "PASS",
+  "cuda_visible_devices": "-1",
+  "python": "E:\\virtual organ\\工作文件_20260927\\GPerturb_GSE261283_20261017\\.venv_gpu\\Scripts\\python.exe",
+  "folds": [
+    {
+      "fold": "panel1__GSE90063_Stat3",
+      "dataset": "GSE90063",
+      "status": "PASS",
+      "n_train": 4435,
+      "n_genes": 2000,
+      "heldout_code": 4,
+      "visible_codes": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        6,
+        7
+      ],
+      "switch_off_max_diff": 0.0,
+      "neg_entries": 0,
+      "max_mean_drift": 4.9960036108132044e-15,
+      "kkt_pass": true,
+      "audit_denied_count": 0
+    },
+    {
+      "fold": "panel1__GSE211862_Myod1",
+      "dataset": "GSE211862",
+      "status": "PASS",
+      "n_train": 2801,
+      "n_genes": 2000,
+      "heldout_code": 2,
+      "visible_codes": [
+        0,
+        1,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "switch_off_max_diff": 0.0,
+      "neg_entries": 0,
+      "max_mean_drift": 5.551115123125783e-15,
+      "kkt_pass": true,
+      "audit_denied_count": 0
+    }
+  ],
+  "integrity_audit": {
+    "status": "PASS",
+    "checked": 18,
+    "matched": 18,
+    "artifacts": [
+      {
+        "manifest_path": "E:\\virtual organ\\工作文件_20260927\\纯原版LA_v2_主线v13_顶刊冲刺\\Stage1_15方向可行性初筛_20261229\\eval\\feasibility_15dirs_ranking_by_dataset.csv",
+        "resolved_path": "E:\\virtual organ\\工作文件_20260927\\纯原版LA_v2_主线v13_顶刊冲刺\\Stage1_15方向可行性初筛_20261229\\eval\\feasibility_15dirs_ranking_by_dataset.csv",
+        "exists": true,
+        "bytes": 8569,
+        "expected_bytes": 8569,
+        "sha256": "2bd1288449e0e6f11305d8e8175d7192771794bfd5402fb68b14264b288689e7",
+        "expected_sha256": "2bd1288449e0e6f11305d8e8175d7192771794bfd5402fb68b14264b288689e7",
+        "match": true
+      },
+      {
+        "manifest_path": "E:\\virtual organ\\工作文件_20260927\\纯原版LA_v2_主线v13_顶刊冲刺\\Stage2_多范式决赛_8折3籽_20261229\\v2_clean\\eval\\stageB_v2_summary_by_dataset.csv",
+        "resolved_path": "E:\\virtual organ\\工作文件_20260927\\纯原版LA_v2_主线v13_顶刊冲刺\\Stage2_多范式决赛_8折3籽_20261229\\v2_clean\\eval\\stageB_v2_summary_by_dataset.csv",
+        "exists": true,
+        "bytes": 3445,
+        "expected_bytes": 3445,
+        "sha256": "2ce3684509d4cd032f962d2e581618f07968b5205cda1b3c3026ce073ac99117",
+        "expected_sha256": "2ce3684509d4cd032f962d2e581618f07968b5205cda1b3c3026ce073ac99117",
+        "match": true
+      },
+      {
+        "manifest_path": "E:\\virtual organ\\工作文件_20260927\\纯原版LA_v2_主线v13_顶刊冲刺\\Stage3_全24方向6籽跨范式主表_20261229\\v3_real_144\\eval_official_ctx\\eval\\stageC_full_1152_groups.csv",
+        "resolved_path": "E:\\virtual organ\\工作文件_20260927\\纯原版LA_v2_主线v13_顶刊冲刺\\Stage3_全24方向6籽跨范式主表_20261229\\v3_real_144\\eval_official_ctx\\eval\\stageC_full_1152_groups.csv",
+        "exists": true,
+        "bytes": 502079,
+        "expected_bytes": 502079,
+        "sha256": "f94b09f843e6564f437897e541ac5b06fec19ae97ac8234be2b1cd76a767dd37",
+        "expected_sha256": "f94b09f843e6564f437897e541ac5b06fec19ae97ac8234be2b1cd76a767dd37",
+        "match": true
+      },
+      {
+        "manifest_path": "E:\\virtual organ\\工作文件_20260927\\纯原版LA_v2_主线v13_顶刊冲刺\\Stage4_Norman19第三方外部验证_20261230\\v2_official_real\\eval\\norman19_stageD_882_groups.csv",
+        "resolved_path": "E:\\virtual organ\\工作文件_20260927\\纯原版LA_v2_主线v13_顶刊冲刺\\Stage4_Norman19第三方外部验证_20261230\\v2_official_real\\eval\\norman19_stageD_882_groups.csv",
+        "exists": true,
+        "bytes": 224646,
+        "expected_bytes": 224646,
+        "sha256": "7f99ea91d2038a04c160bae42452f56c652d95b900e8d06566e1fa0816afd372",
+        "expected_sha256": "7f99ea91d2038a04c160bae42452f56c652d95b900e8d06566e1fa0816afd372",
+        "match": true
+      },
+      {
+        "manifest_path": "E:\\virtual organ\\工作文件_20260927\\纯原版LA_v2_主线v13_顶刊冲刺\\Stage4B_六背景84向泛化验证_20261230\\eval\\stageD2_60dir3seed_1260_groups.csv",
+        "resolved_path": "E:\\virtual organ\\工作文件_20260927\\纯原版LA_v2_主线v13_顶刊冲刺\\Stage4B_六背景84向泛化验证_20261230\\eval\\stageD2_60dir3seed_1260_groups.csv",
+        "exists": true,
+        "bytes": 280154,
+        "expected_bytes": 280154,
+        "sha256": "a47dc2192f7884f3aa0368db22092df6b33ded6c40aad4cb25bc60bd97d11a87",
+        "expected_sha256": "a47dc2192f7884f3aa0368db22092df6b33ded6c40aad4cb25bc60bd97d11a87",
+        "match": true
+      },
+      {
+        "manifest_path": "E:\\virtual organ\\工作文件_20260927\\纯原版LA_v2_主线v13_顶刊冲刺\\Stage5_理论仿真与生物可解释性_20261230\\v2_complete\\eval\\e1_theorem_verification.json",
+        "resolved_path": "E:\\virtual organ\\工作文件_20260927\\纯原版LA_v2_主线v13_顶刊冲刺\\Stage5_理论仿真与生物可解释性_20261230\\v2_complete\\eval\\e1_theorem_verification.json",
+        "exists": true,
+        "bytes": 2182,
+        "expected_bytes": 2182,
+        "sha256": "4b236c4e7f3225862955f7c47d2fa601e4a94df69ee1ca11fd6618b3b200539e",
+        "expected_sha256": "4b236c4e7f3225862955f7c47d2fa601e4a94df69ee1ca11fd6618b3b200539e",
+        "match": true
+      },
+      {
+        "manifest_path": "E:\\virtual organ\\工作文件_20260927\\纯原版LA_v2_主线v13_顶刊冲刺\\Stage5_理论仿真与生物可解释性_20261230\\v2_complete\\eval\\e2a_ablation_1008_groups.csv",
+        "resolved_path": "E:\\virtual organ\\工作文件_20260927\\纯原版LA_v2_主线v13_顶刊冲刺\\Stage5_理论仿真与生物可解释性_20261230\\v2_complete\\eval\\e2a_ablation_1008_groups.csv",
+        "exists": true,
+        "bytes": 431812,
+        "expected_bytes": 431812,
+        "sha256": "79fa49781c4aba73beb897dc4943f3cd645255359c70041b7c5cc8ec6b4af3ea",
+        "expected_sha256": "79fa49781c4aba73beb897dc4943f3cd645255359c70041b7c5cc8ec6b4af3ea",
+        "match": true
+      },
+      {
+        "manifest_path": "E:\\virtual organ\\工作文件_20260927\\纯原版LA_v2_主线v13_顶刊冲刺\\Stage5_理论仿真与生物可解释性_20261230\\v2_complete\\eval\\e3_summary.json",
+        "resolved_path": "E:\\virtual organ\\工作文件_20260927\\纯原版LA_v2_主线v13_顶刊冲刺\\Stage5_理论仿真与生物可解释性_20261230\\v2_complete\\eval\\e3_summary.json",
+        "exists": true,
+        "bytes": 3499,
+        "expected_bytes": 3499,
+        "sha256": "b8eaf6c3967895cd47824120d0b943aa08169d719cb9b845b534a1b8261e9a72",
+        "expected_sha256": "b8eaf6c3967895cd47824120d0b943aa08169d719cb9b845b534a1b8261e9a72",
+        "match": true
+      },
+      {
+        "manifest_path": "E:\\virtual organ\\工作文件_20260927\\纯原版LA_v2_主线v13_顶刊冲刺\\Stage6_Rebuttal与顶刊图表审计_20261230\\eval\\f1_cone_rebuttal_144_groups.csv",
+        "resolved_path": "E:\\virtual organ\\工作文件_20260927\\纯原版LA_v2_主线v13_顶刊冲刺\\Stage6_Rebuttal与顶刊图表审计_20261230\\eval\\f1_cone_rebuttal_144_groups.csv",
+        "exists": true,
+        "bytes": 65840,
+        "expected_bytes": 65840,
+        "sha256": "20e34c865a93953ce3b90e7dd40749b5ab2f8d8769634d4d6a9eac8acc23278f",
+        "expected_sha256": "20e34c865a93953ce3b90e7dd40749b5ab2f8d8769634d4d6a9eac8acc23278f",
+        "match": true
+      },
+      {
+        "manifest_path": "E:\\virtual organ\\工作文件_20260927\\纯原版LA_v2_主线v13_顶刊冲刺\\Stage6_Rebuttal与顶刊图表审计_20261230\\eval\\f2_sensitivity_and_runtime.csv",
+        "resolved_path": "E:\\virtual organ\\工作文件_20260927\\纯原版LA_v2_主线v13_顶刊冲刺\\Stage6_Rebuttal与顶刊图表审计_20261230\\eval\\f2_sensitivity_and_runtime.csv",
+        "exists": true,
+        "bytes": 25550,
+        "expected_bytes": 25550,
+        "sha256": "0a685651812fa5999c78750453bdbb79857172b0b17709253ded72ee44693243",
+        "expected_sha256": "0a685651812fa5999c78750453bdbb79857172b0b17709253ded72ee44693243",
+        "match": true
+      },
+      {
+        "manifest_path": "E:\\virtual organ\\工作文件_20260927\\纯原版LA_v2_主线v13_顶刊冲刺\\Stage6_Rebuttal与顶刊图表审计_20261230\\eval\\f3_cross_seed_stability_6seeds.csv",
+        "resolved_path": "E:\\virtual organ\\工作文件_20260927\\纯原版LA_v2_主线v13_顶刊冲刺\\Stage6_Rebuttal与顶刊图表审计_20261230\\eval\\f3_cross_seed_stability_6seeds.csv",
+        "exists": true,
+        "bytes": 2341,
+        "expected_bytes": 2341,
+        "sha256": "1c521201dd4554d6aade2e95abf9c2526d715494bc41ecd1c2552279ad731f44",
+        "expected_sha256": "1c521201dd4554d6aade2e95abf9c2526d715494bc41ecd1c2552279ad731f44",
+        "match": true
+      },
+      {
+        "manifest_path": "E:\\virtual organ\\工作文件_20260927\\纯原版LA_v2_主线v13_顶刊冲刺\\Stage6_Rebuttal与顶刊图表审计_20261230\\eval\\f5_cone_4bg_180_groups.csv",
+        "resolved_path": "E:\\virtual organ\\工作文件_20260927\\纯原版LA_v2_主线v13_顶刊冲刺\\Stage6_Rebuttal与顶刊图表审计_20261230\\eval\\f5_cone_4bg_180_groups.csv",
+        "exists": true,
+        "bytes": 38170,
+        "expected_bytes": 38170,
+        "sha256": "496d453537e3fffc8b615ff79af894e1b5d45d8895e4761337b6520422be8f5a",
+        "expected_sha256": "496d453537e3fffc8b615ff79af894e1b5d45d8895e4761337b6520422be8f5a",
+        "match": true
+      },
+      {
+        "manifest_path": "E:\\virtual organ\\工作文件_20260927\\纯原版LA_v2_主线v13_顶刊冲刺\\Stage6_Rebuttal与顶刊图表审计_20261230\\eval\\f6_norman19_cone_126_groups.csv",
+        "resolved_path": "E:\\virtual organ\\工作文件_20260927\\纯原版LA_v2_主线v13_顶刊冲刺\\Stage6_Rebuttal与顶刊图表审计_20261230\\eval\\f6_norman19_cone_126_groups.csv",
+        "exists": true,
+        "bytes": 19617,
+        "expected_bytes": 19617,
+        "sha256": "e22763f0fa929c3d2a00aeb145877cd892bad0e12f1721357ebb148258f51fe4",
+        "expected_sha256": "e22763f0fa929c3d2a00aeb145877cd892bad0e12f1721357ebb148258f51fe4",
+        "match": true
+      },
+      {
+        "manifest_path": "E:\\virtual organ\\工作文件_20260927\\纯原版LA_v2_主线v13_顶刊冲刺\\Stage6_Rebuttal与顶刊图表审计_20261230\\eval\\master_8benchmarks_126dirs.csv",
+        "resolved_path": "E:\\virtual organ\\工作文件_20260927\\纯原版LA_v2_主线v13_顶刊冲刺\\Stage6_Rebuttal与顶刊图表审计_20261230\\eval\\master_8benchmarks_126dirs.csv",
+        "exists": true,
+        "bytes": 7846,
+        "expected_bytes": 7846,
+        "sha256": "0b21449f4884a20a32943b61c708c3a00855b1760f73fcb0839f962f90cd258a",
+        "expected_sha256": "0b21449f4884a20a32943b61c708c3a00855b1760f73fcb0839f962f90cd258a",
+        "match": true
+      },
+      {
+        "manifest_path": "E:\\virtual organ\\工作文件_20260927\\纯原版LA_v2_主线v13_顶刊冲刺\\Stage6_Rebuttal与顶刊图表审计_20261230\\figures\\fig1_theory_verification.png",
+        "resolved_path": "E:\\virtual organ\\工作文件_20260927\\纯原版LA_v2_主线v13_顶刊冲刺\\Stage6_Rebuttal与顶刊图表审计_20261230\\figures\\fig1_theory_verification.png",
+        "exists": true,
+        "bytes": 288320,
+        "expected_bytes": 288320,
+        "sha256": "ce8f824238fc508120eed93f7e2261dd72886ee9de190350d07014ea2e686fc4",
+        "expected_sha256": "ce8f824238fc508120eed93f7e2261dd72886ee9de190350d07014ea2e686fc4",
+        "match": true
+      },
+      {
+        "manifest_path": "E:\\virtual organ\\工作文件_20260927\\纯原版LA_v2_主线v13_顶刊冲刺\\Stage6_Rebuttal与顶刊图表审计_20261230\\figures\\fig2_8benchmark_pareto.png",
+        "resolved_path": "E:\\virtual organ\\工作文件_20260927\\纯原版LA_v2_主线v13_顶刊冲刺\\Stage6_Rebuttal与顶刊图表审计_20261230\\figures\\fig2_8benchmark_pareto.png",
+        "exists": true,
+        "bytes": 265587,
+        "expected_bytes": 265587,
+        "sha256": "04220005c39f59bc3d4c90f2c20cdb24b1d1511bf0d6374fb67781f5798290e2",
+        "expected_sha256": "04220005c39f59bc3d4c90f2c20cdb24b1d1511bf0d6374fb67781f5798290e2",
+        "match": true
+      },
+      {
+        "manifest_path": "E:\\virtual organ\\工作文件_20260927\\纯原版LA_v2_主线v13_顶刊冲刺\\Stage6_Rebuttal与顶刊图表审计_20261230\\figures\\fig3_ablation_and_rebuttal.png",
+        "resolved_path": "E:\\virtual organ\\工作文件_20260927\\纯原版LA_v2_主线v13_顶刊冲刺\\Stage6_Rebuttal与顶刊图表审计_20261230\\figures\\fig3_ablation_and_rebuttal.png",
+        "exists": true,
+        "bytes": 334637,
+        "expected_bytes": 334637,
+        "sha256": "eeb5607c82f92dc476b8314b728760f579e4658df9b2304fa32e977fa971d4d1",
+        "expected_sha256": "eeb5607c82f92dc476b8314b728760f579e4658df9b2304fa32e977fa971d4d1",
+        "match": true
+      },
+      {
+        "manifest_path": "E:\\virtual organ\\工作文件_20260927\\纯原版LA_v2_主线v13_顶刊冲刺\\Stage6_Rebuttal与顶刊图表审计_20261230\\figures\\fig4_bio_interpretability.png",
+        "resolved_path": "E:\\virtual organ\\工作文件_20260927\\纯原版LA_v2_主线v13_顶刊冲刺\\Stage6_Rebuttal与顶刊图表审计_20261230\\figures\\fig4_bio_interpretability.png",
+        "exists": true,
+        "bytes": 279723,
+        "expected_bytes": 279723,
+        "sha256": "d828c91b98c58cf95b88577f4118ce1d91a569b10b388f00972cab67d0991909",
+        "expected_sha256": "d828c91b98c58cf95b88577f4118ce1d91a569b10b388f00972cab67d0991909",
+        "match": true
+      }
+    ],
+    "mismatches": [],
+    "audit_denied_count": 0,
+    "manifest_status": "FINAL_VERIFIED_ALL_CLEAN"
+  },
+  "elapsed_sec": 0.20479488372802734
+}

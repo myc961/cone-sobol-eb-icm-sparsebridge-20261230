@@ -1,0 +1,48 @@
+﻿# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Model and data artifacts
+*.pt
+*.pth
+*.ckpt
+*.npz
+*.h5ad
+*.npy
+*.hdf5
+
+# Lock files and logs
+*.lock
+*.log
+
+# Secrets and credentials
+.env
+.env.*
+*.pem
+*.key
+*secret*
+*credential*
+*token*
+*password*
+
+# Local caches and environments
+.cache/
+cache/
+.pytest_cache/
+.mypy_cache/
+.venv/
+venv/
+env/
+node_modules/
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Build outputs
+build/
+dist/
+*.egg-info/
