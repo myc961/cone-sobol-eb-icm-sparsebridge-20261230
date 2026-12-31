@@ -1,0 +1,25 @@
+{
+  "result_count": 22,
+  "docs": [
+    "01_benchmarks_8x126.md",
+    "02_paradigms_m1_m2_m3.md",
+    "03_theory_and_simulation.md",
+    "04_ablation_and_rebuttal.md",
+    "05_bio_interpretability.md",
+    "06_screening_and_falsified.md",
+    "07_sources.md",
+    "08_columns.md",
+    "09_plots_and_repro.md"
+  ],
+  "plots": [
+    "01_8基准Cosine对比柱状图.png",
+    "02_E1合成仿真MSE对比图.png",
+    "03_E2a组件消融柱状图.png",
+    "04_Prop4非负锥拮抗修复对比图.png",
+    "05_跨6种子稳定性对比图.png",
+    "06_Norman19全基线对比图.png"
+  ],
+  "master_mean_cosine": 0.520195888200236,
+  "e1_mean_sobol_mse": 0.003371763183433536,
+  "readme_lines": 346
+}
