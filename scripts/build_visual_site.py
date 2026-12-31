@@ -22,7 +22,14 @@ def esc(x): return str(x).replace('|','\\|')
 def table(df, cols, n=12):
     d=df.loc[:,[c for c in cols if c in df.columns]].head(n)
     out=['| '+' | '.join(d.columns)+' |','| '+' | '.join('---' for _ in d.columns)+' |']
-    for _,r in d.iterrows(): out.append('| '+' | '.join(fmt(v) if isinstance(v,(int,float)) else esc(v) for v in r)+' |')
+    for _,r in d.iterrows():
+        vals=[]
+        for c,v in r.items():
+            # 只在展示层纠正两个 rep1 时间点标签，原始 CSV 保持不变。
+            if c=='species_system' and r.get('benchmark')=='GSE211862_rep1_24h': v='Mouse_MEF_24h_OE'
+            elif c=='species_system' and r.get('benchmark')=='GSE211862_rep1_72h': v='Mouse_MEF_72h_OE'
+            vals.append(fmt(v) if isinstance(v,(int,float)) else esc(v))
+        out.append('| '+' | '.join(vals)+' |')
     return '\n'.join(out)
 def nav(prefix=''):
     return '**导航** ' + ' · '.join(f'[{label}]({prefix}docs/{name})' for label,name in NAV)
@@ -52,21 +59,23 @@ def plot_all():
         vals=piv[a] if a in piv else pd.Series(index=piv.index,dtype=float); bars=ax.bar(x+(i-len(arms)/2+.5)*w,vals,width=w,label=a.replace('_',' '),color=colors[i]);
         for z,v in zip(bars,vals):
             if pd.notna(v): ax.text(z.get_x()+z.get_width()/2,z.get_height(),f'{v:.3f}',ha='center',va='bottom',fontsize=6,rotation=90)
-    ax.set_title('8基准 held-out Cosine 对比'); ax.set_xlabel('基准（数据集与物种系统标签见结果表）'); ax.set_ylabel('Cosine(logFC)'); ax.legend(ncol=3,fontsize=8); ax.grid(axis='y',alpha=.25); save(fig,PLOT_NAMES[0])
+    ax.set_title('8基准 held-out Cosine 对比'); ax.set_xlabel('真实基准名'); ax.set_ylabel('Cosine(logFC)'); ax.set_xticks(x,piv.index,rotation=35,ha='right',fontsize=8); ax.set_ylim(0, max(1.02,float(piv.max().max())*1.12)); ax.legend(ncol=1,fontsize=7,loc='upper left',bbox_to_anchor=(1.01,1),borderaxespad=0); fig.subplots_adjust(right=.76); ax.grid(axis='y',alpha=.25); save(fig,PLOT_NAMES[0])
     # 02 E1 synthetic MSE.
     d=csv('e1_summary_by_regime.csv'); methods=[c for c in ['Pairwise_Inversion_mse','Unconstrained_3Way_OLS_mse','Plain_Additive_Ridge_mse','Sobol_Orthogonal_Only_mse','Sobol_EB_ICM_PD_mse'] if c in d.columns]; vals=d[methods].mean(); fig,ax=plt.subplots(figsize=(9,5)); bars=ax.bar([m.replace('_mse','').replace('_',' ') for m in methods],vals,color=colors[:len(methods)]); ax.set_title('E1 合成仿真：跨 regime 平均 MSE'); ax.set_ylabel('MSE（由 28 个 regime 逐列平均）'); ax.tick_params(axis='x',rotation=25)
     for z,v in zip(bars,vals): ax.text(z.get_x()+z.get_width()/2,z.get_height(),f'{v:.5f}',ha='center',va='bottom',fontsize=8)
     ax.legend(['均值'],loc='best'); ax.grid(axis='y',alpha=.25); save(fig,PLOT_NAMES[1])
     # 03 E2a ablation.
-    d=csv('e2a_ablation_summary_by_dataset.csv'); acol=cols(d,['arm'],'消融臂'); ycol=cols(d,['cosine_logfc'],'Cosine'); g=d.groupby(acol,sort=False)[ycol].mean(); fig,ax=plt.subplots(figsize=(10,5)); bars=ax.bar([str(i).replace('_',' ') for i in g.index],g.values,color=colors[:len(g)]); ax.set_title('E2a 组件消融：平均 Cosine(logFC)'); ax.set_xlabel('消融臂'); ax.set_ylabel('Cosine(logFC)'); ax.tick_params(axis='x',rotation=35); ax.legend(['真实均值'],loc='best')
-    for z,v in zip(bars,g.values): ax.text(z.get_x()+z.get_width()/2,v,f'{v:.3f}',ha='center',va='bottom',fontsize=7)
-    ax.grid(axis='y',alpha=.25); save(fig,PLOT_NAMES[2])
+    d=csv('e2a_ablation_summary_by_dataset.csv'); acol=cols(d,['arm'],'消融臂'); ycol=cols(d,['cosine_logfc'],'Cosine'); d=d[d['dataset_group'].isin(['GSE90063_12','GSE211862_12'])]; g=d.pivot_table(index=acol,columns='dataset_group',values=ycol,aggfunc='mean'); fig,ax=plt.subplots(figsize=(11,5)); x=np.arange(len(g)); groups=[z for z in ['GSE90063_12','GSE211862_12'] if z in g.columns]; w=.8/max(len(groups),1)
+    for i,grp in enumerate(groups):
+        bars=ax.bar(x+(i-len(groups)/2+.5)*w,g[grp],w,label=grp,color=colors[i]);
+        for z,v in zip(bars,g[grp]): ax.text(z.get_x()+z.get_width()/2,v,f'{v:.3f}',ha='center',va='bottom',fontsize=7)
+    ax.set_title('E2a 组件消融：两个指定数据集的 Cosine(logFC)'); ax.set_xlabel('七个消融臂'); ax.set_ylabel('Cosine(logFC)'); ax.set_xticks(x,[str(i).replace('_',' ') for i in g.index],rotation=35,ha='right'); ax.legend(loc='upper left',bbox_to_anchor=(1.01,1),fontsize=8); fig.subplots_adjust(right=.80); ax.grid(axis='y',alpha=.25); save(fig,PLOT_NAMES[2])
     # 04 Prop4 cone repair.
-    d=csv('f1_cone_vs_stageC_summary.csv'); d=d[d['arm'].isin(['M1_Cone_Sobol_EB_ICM','StageC_Arm0','StageC_Arm1'])]; piv=d.pivot_table(index='dataset',columns='arm',values='cosine_logfc',aggfunc='mean'); fig,ax=plt.subplots(figsize=(9,5)); arms2=list(piv.columns); x=np.arange(len(piv)); w=.8/max(len(arms2),1)
+    d=csv('f1_cone_vs_stageC_summary.csv'); d=d[d['dataset'].isin(['ALL_24','GSE211862_12','GSE90063_12','GSE90063_P2P4_9']) & d['arm'].isin(['M1_Cone_Sobol_EB_ICM','StageC_Arm0','StageC_Arm1','StageC_M1'])]; piv=d.pivot_table(index='dataset',columns='arm',values='cosine_logfc',aggfunc='mean').reindex(['ALL_24','GSE211862_12','GSE90063_12','GSE90063_P2P4_9']); fig,ax=plt.subplots(figsize=(10,5)); arms2=list(piv.columns); x=np.arange(len(piv)); w=.8/max(len(arms2),1)
     for i,a in enumerate(arms2):
         bars=ax.bar(x+(i-len(arms2)/2+.5)*w,piv[a],w,label=a,color=colors[i]);
         for z,v in zip(bars,piv[a]): ax.text(z.get_x()+z.get_width()/2,v,f'{v:.3f}',ha='center',va='bottom',fontsize=7)
-    ax.set_title('Prop4 非负锥拮抗修复：Cosine 对照'); ax.set_xlabel('数据集'); ax.set_ylabel('Cosine(logFC)'); ax.legend(fontsize=8); ax.grid(axis='y',alpha=.25); save(fig,PLOT_NAMES[3])
+    ax.set_title('Prop4 非负锥拮抗修复：Cosine 对照'); ax.set_xlabel('真实数据集名'); ax.set_ylabel('Cosine(logFC)'); ax.set_ylim(0,.84); ax.set_xticks(x,piv.index); ax.legend(fontsize=8,loc='upper left',bbox_to_anchor=(1.01,1),borderaxespad=0); fig.subplots_adjust(right=.78); ax.grid(axis='y',alpha=.25); save(fig,PLOT_NAMES[3])
     # 05 six seed stability with worst markers.
     d=csv('f3_cross_seed_stability_6seeds.csv'); d=d[d['n_seeds']==6]; fig,ax=plt.subplots(figsize=(10,5)); labels=(d['dataset'].astype(str)+' '+d['arm'].astype(str)).tolist(); x=np.arange(len(d)); ax.errorbar(x,d['cos_mean'],yerr=d['cos_std'],fmt='o',color=colors[2],ecolor=colors[0],capsize=3,label='均值±标准差'); worst=d['cos_worst_seed']; ax.scatter(x,worst,marker='x',color=colors[4],label='最差种子');
     for i,v in enumerate(d['cos_mean']): ax.text(i,v,f'{v:.3f}',fontsize=6,ha='center',va='bottom'); ax.text(i,worst.iloc[i],f'最差 {worst.iloc[i]:.3f}',fontsize=5,ha='center',va='top')
@@ -77,7 +86,7 @@ def plot_all():
         bars=ax.bar(x+(i-len(arms3)/2+.5)*w,piv[a],w,label=str(a).replace('_',' '),color=colors[i%len(colors)]);
         for z,v in zip(bars,piv[a]):
             if pd.notna(v): ax.text(z.get_x()+z.get_width()/2,v,f'{v:.3f}',ha='center',va='bottom',fontsize=6,rotation=90)
-    ax.set_title('Norman19 全基线任务对照'); ax.set_xlabel('任务'); ax.set_ylabel('Cosine(logFC)'); ax.set_xticks(x,piv.index,rotation=20); ax.legend(fontsize=7,ncol=2); ax.grid(axis='y',alpha=.25); save(fig,PLOT_NAMES[5])
+    ax.set_title('Norman19 全基线任务对照'); ax.set_xlabel('任务'); ax.set_ylabel('Cosine(logFC)'); ax.set_xticks(x,piv.index,rotation=20); ax.legend(fontsize=7,ncol=2,loc='upper left',bbox_to_anchor=(1.01,1),borderaxespad=0); fig.subplots_adjust(right=.76); ax.grid(axis='y',alpha=.25); save(fig,PLOT_NAMES[5])
     shutil.rmtree(tmp,ignore_errors=True)
 
 def build_docs():

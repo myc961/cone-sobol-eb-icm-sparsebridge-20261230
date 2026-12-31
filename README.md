@@ -40,16 +40,16 @@
 | GSE211862_OE_12 | Mouse_OE_48h | M2_SparseBridge_FactorGP | 0.603396 | 0.129817 | 0 |
 | GSE211862_OE_12 | Mouse_OE_48h | M3_SparseBridge_ZICopula | 0.603396 | 0.129817 | 0 |
 | GSE211862_OE_12 | Mouse_OE_48h | Arm5_NegCtrl_Unanchored | 0.541444 | 0.172497 | 0 |
-| GSE211862_rep1_24h | Human_OE_24h | Arm0_GPerturb_Orig | 0.506681 | 缺失 | 62.8056 |
-| GSE211862_rep1_24h | Human_OE_24h | Arm1_BaiZe_Orig | 0.470532 | 缺失 | 6266.28 |
-| GSE211862_rep1_24h | Human_OE_24h | Arm2_Sobol_EB_ICM | 0.593984 | 缺失 | 0 |
-| GSE211862_rep1_24h | Human_OE_24h | M1_SparseBridge_Diff | 0.593984 | 缺失 | 0 |
-| GSE211862_rep1_24h | Human_OE_24h | M2_SparseBridge_FactorGP | 0.593984 | 缺失 | 0 |
-| GSE211862_rep1_24h | Human_OE_24h | M3_SparseBridge_ZICopula | 0.593984 | 缺失 | 0 |
-| GSE211862_rep1_24h | Human_OE_24h | Arm5_NegCtrl_Unanchored | 0.513565 | 缺失 | 0 |
-| GSE211862_rep1_72h | Human_OE_72h | Arm0_GPerturb_Orig | 0.476025 | 缺失 | 325.75 |
-| GSE211862_rep1_72h | Human_OE_72h | Arm1_BaiZe_Orig | 0.46313 | 缺失 | 25898.9 |
-| GSE211862_rep1_72h | Human_OE_72h | Arm2_Sobol_EB_ICM | 0.531926 | 缺失 | 0 |
+| GSE211862_rep1_24h | Mouse_MEF_24h_OE | Arm0_GPerturb_Orig | 0.506681 | 缺失 | 62.8056 |
+| GSE211862_rep1_24h | Mouse_MEF_24h_OE | Arm1_BaiZe_Orig | 0.470532 | 缺失 | 6266.28 |
+| GSE211862_rep1_24h | Mouse_MEF_24h_OE | Arm2_Sobol_EB_ICM | 0.593984 | 缺失 | 0 |
+| GSE211862_rep1_24h | Mouse_MEF_24h_OE | M1_SparseBridge_Diff | 0.593984 | 缺失 | 0 |
+| GSE211862_rep1_24h | Mouse_MEF_24h_OE | M2_SparseBridge_FactorGP | 0.593984 | 缺失 | 0 |
+| GSE211862_rep1_24h | Mouse_MEF_24h_OE | M3_SparseBridge_ZICopula | 0.593984 | 缺失 | 0 |
+| GSE211862_rep1_24h | Mouse_MEF_24h_OE | Arm5_NegCtrl_Unanchored | 0.513565 | 缺失 | 0 |
+| GSE211862_rep1_72h | Mouse_MEF_72h_OE | Arm0_GPerturb_Orig | 0.476025 | 缺失 | 325.75 |
+| GSE211862_rep1_72h | Mouse_MEF_72h_OE | Arm1_BaiZe_Orig | 0.46313 | 缺失 | 25898.9 |
+| GSE211862_rep1_72h | Mouse_MEF_72h_OE | Arm2_Sobol_EB_ICM | 0.531926 | 缺失 | 0 |
 
 ## 核心表二：E1 理论仿真真实 MSE 表
 
