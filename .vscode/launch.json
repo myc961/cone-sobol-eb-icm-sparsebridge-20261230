@@ -1,0 +1,7 @@
+﻿{
+  "version": "0.2.0",
+  "configurations": [
+    {"name": "构建可视化门户", "type": "debugpy", "request": "launch", "program": "${workspaceFolder}/scripts/build_visual_site.py", "console": "integratedTerminal", "cwd": "${workspaceFolder}"},
+    {"name": "运行门户校验", "type": "debugpy", "request": "launch", "program": "${workspaceFolder}/verify.py", "console": "integratedTerminal", "cwd": "${workspaceFolder}"}
+  ]
+}

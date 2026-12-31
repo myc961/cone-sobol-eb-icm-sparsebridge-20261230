@@ -1,0 +1,7 @@
+﻿{
+  "version": "2.0.0",
+  "tasks": [
+    {"label": "构建可视化门户", "type": "process", "command": "${config:python.defaultInterpreterPath}", "args": ["${workspaceFolder}/scripts/build_visual_site.py"], "options": {"cwd": "${workspaceFolder}"}, "problemMatcher": []},
+    {"label": "运行门户校验", "type": "process", "command": "${config:python.defaultInterpreterPath}", "args": ["${workspaceFolder}/verify.py"], "options": {"cwd": "${workspaceFolder}"}, "problemMatcher": []}
+  ]
+}

@@ -1,51 +1,71 @@
-﻿# Cone-Sobol-EB-ICM SparseBridge
+# Cone-Sobol-EB-ICM SparseBridge 发布门户
 
-Stage 7 release package for the Cone-Sobol-EB-ICM SparseBridge manuscript, figures, reproducibility code, audited results, and advisor briefing materials.
+本页面由 `scripts/build_visual_site.py` 从 `results/` 内真实审计文件生成。门户保留 `manuscript/`、`figures/`、`repro_code/`、`results/` 与 `advisor_briefing/` 原目录，新增中文专题页和可复核图件。
 
-本仓库是 Cone-Sobol-EB-ICM SparseBridge 项目的 Stage 7 发布包，包含论文稿件、图件、复现代码、审计结果和导师简报材料。
+## 快速入口
 
-## Contents
+- [01 01_项目概览.md](docs/01_项目概览.md)
+- [02 02_数据与审计.md](docs/02_数据与审计.md)
+- [03 03_理论验证.md](docs/03_理论验证.md)
+- [04 04_消融与统计检验.md](docs/04_消融与统计检验.md)
+- [05 05_基因案例.md](docs/05_基因案例.md)
+- [06 06_跨种子稳定性.md](docs/06_跨种子稳定性.md)
+- [07 07_敏感性与跨任务.md](docs/07_敏感性与跨任务.md)
+- [08 08_边界与证伪.md](docs/08_边界与证伪.md)
+- [09 09_复现与校验.md](docs/09_复现与校验.md)
 
-- `manuscript/` contains the available Stage 7 manuscript drafts and audit notes.
-- `figures/` contains the available figures in PDF, PNG, and SVG formats.
-- `repro_code/` contains the reproducibility implementation and smoke-test report.
-- `results/` contains the specified 22 CSV and JSON result files from Stages 3–6.
-- `advisor_briefing/` contains the final DOCX briefing and PPTX presentation. Temporary rendering directories are excluded.
-- `stage7_generate_figures.py` is the Stage 7 figure-generation script.
+- [图件 01_理论误差_vs余弦.png](plots/01_理论误差_vs余弦.png)
+- [图件 02_消融余弦_vs_RMSE.png](plots/02_消融余弦_vs_RMSE.png)
+- [图件 03_锥约束余弦_vs_MMD.png](plots/03_锥约束余弦_vs_MMD.png)
+- [图件 04_敏感性RMSE_vs余弦.png](plots/04_敏感性RMSE_vs余弦.png)
+- [图件 05_跨种子稳定性.png](plots/05_跨种子稳定性.png)
+- [图件 06_Norman19任务对照.png](plots/06_Norman19任务对照.png)
 
-## Contents 目录
+## 数据清单（脚本读取）
 
-- `manuscript/` 收录当前可用的 Stage 7 论文稿件与核验记录。
-- `figures/` 收录当前可用的 PDF、PNG 和 SVG 图件。
-- `repro_code/` 收录复现代码与 smoke-test 报告。
-- `results/` 收录指定的 22 份 Stage 3–6 CSV 和 JSON 结果文件。
-- `advisor_briefing/` 收录最终 DOCX 汇报和 PPTX 路演文件，临时渲染目录未纳入。
-- `stage7_generate_figures.py` 是 Stage 7 图件生成脚本。
+共读取 **22** 份 CSV/JSON。文件大小和链接由脚本计算。
 
-## Reproducibility
+| 文件 | 类型 | 字节数 |
+| --- | --- | ---: |
+| [`e1_summary_by_regime.csv`](results/e1_summary_by_regime.csv) | CSV | 7024 |
+| [`e1_theorem_verification.json`](results/e1_theorem_verification.json) | JSON | 2182 |
+| [`e2a_ablation_summary_by_dataset.csv`](results/e2a_ablation_summary_by_dataset.csv) | CSV | 4858 |
+| [`e2a_wilcoxon_tests.json`](results/e2a_wilcoxon_tests.json) | JSON | 25064 |
+| [`e3_gene_case_studies.csv`](results/e3_gene_case_studies.csv) | CSV | 35333 |
+| [`e3_summary.json`](results/e3_summary.json) | JSON | 3499 |
+| [`f1_cone_rebuttal_summary.json`](results/f1_cone_rebuttal_summary.json) | JSON | 18915 |
+| [`f1_cone_vs_stageC_summary.csv`](results/f1_cone_vs_stageC_summary.csv) | CSV | 3051 |
+| [`f2_sensitivity_summary.csv`](results/f2_sensitivity_summary.csv) | CSV | 3863 |
+| [`f3_cross_seed_stability_6seeds.csv`](results/f3_cross_seed_stability_6seeds.csv) | CSV | 2341 |
+| [`f3_gse90063_nabc_stratification.csv`](results/f3_gse90063_nabc_stratification.csv) | CSV | 8754 |
+| [`f5_ascl1_antagonism_gene_repair.csv`](results/f5_ascl1_antagonism_gene_repair.csv) | CSV | 1079 |
+| [`f5_cone_4bg_comparison.csv`](results/f5_cone_4bg_comparison.csv) | CSV | 903 |
+| [`f6_norman19_cone_comparison.csv`](results/f6_norman19_cone_comparison.csv) | CSV | 439 |
+| [`integrity_audit_manifest_final.json`](results/integrity_audit_manifest_final.json) | JSON | 7618 |
+| [`master_8benchmarks_126dirs.csv`](results/master_8benchmarks_126dirs.csv) | CSV | 7846 |
+| [`norman19_stageD_stats_tests.json`](results/norman19_stageD_stats_tests.json) | JSON | 54839 |
+| [`norman19_stageD_summary_by_task.csv`](results/norman19_stageD_summary_by_task.csv) | CSV | 6292 |
+| [`stageC_full_stats_tests.json`](results/stageC_full_stats_tests.json) | JSON | 46053 |
+| [`stageC_full_summary_by_dataset.csv`](results/stageC_full_summary_by_dataset.csv) | CSV | 793 |
+| [`stageD2_4bg_summary.csv`](results/stageD2_4bg_summary.csv) | CSV | 6243 |
+| [`stageD2_stats_tests.json`](results/stageD2_stats_tests.json) | JSON | 9426 |
 
-The code package includes `repro_code/run_repro_smoke.py` and its recorded `smoke_report.json`. Run the smoke test from the repository root with Python 3.
+## 结果边界与中立披露
 
-复现实验入口是 `repro_code/run_repro_smoke.py`，对应的记录文件是 `repro_code/smoke_report.json`。请在仓库根目录使用 Python 3 运行 smoke test。
+- 数字、样本量、统计检验状态和失败记录均来自 `results/` 原文件，页面不手工补数，不把缺失字段解释为零。
+- 本门户展示审计结果的可追溯性和可复算入口。跨数据集、跨任务的泛化仍受真实数据范围、划分和评价口径约束。
+- 中立项包括消融退步、跨种子波动、敏感性变化、统计不显著或文件中标记的失败。页面保留这些项，不将单一指标写成普遍结论。
+- 证伪项包括 `audit_denied_count`、`blocked`、`failures`、负值条目与均值漂移等审计字段。若原文件报告异常，专题页会原样披露。
 
-## Results provenance
+## 复现与校验
 
-The 22 files in `results/` were copied with their original filenames from the explicitly specified Stage 3, Stage 4, Stage 4B, Stage 5, and Stage 6 source paths. The two files in `advisor_briefing/` were copied from the Stage 7 source directory. No files were synthesized or taken from an unspecified historical directory.
+```powershell
+python scripts/build_visual_site.py
+python verify.py
+```
 
-`results/` 中的 22 个文件按明确指定的 Stage 3、Stage 4、Stage 4B、Stage 5 和 Stage 6 源路径复制，并保留原文件名。`advisor_briefing/` 中的两个文件来自 Stage 7 源目录。没有合成文件，也没有从未指定的历史目录取文件。
+`verify.py` 会检查 22 份结果文件、9 个专题页、6 张 PNG、相对链接、PNG 300 DPI 元数据、禁入扩展名和 25 MB 单文件上限。
 
-## Scope and provenance
+## 既有材料与安全排除
 
-The release working tree is `github_repo_release/`. Stage 1–Stage 6 source files and any previous GitHub repository were left unchanged. Only the specified result files were read from Stages 3–6 for this release package.
-
-本发布工作树是 `github_repo_release/`。Stage 1–Stage 6 源文件和旧 GitHub 仓库均未修改。本次发布只读取明确指定的 Stage 3–6 结果文件。
-
-## Safety and exclusions
-
-The repository excludes Python caches, model checkpoints, array and AnnData files, lock and log files, credentials, secret files, local caches, and temporary advisor rendering directories. Files larger than 25 MB were checked before publication.
-
-仓库排除了 Python 缓存、模型检查点、数组与 AnnData 文件、锁文件和日志文件、凭据与密钥文件、本地缓存以及导师简报临时渲染目录。发布前已检查单文件大小限制。
-
-## License and citation
-
-No license was supplied with the Stage 7 source package. Please add the project license and citation metadata before a formal archival release.
+`manuscript/`、`figures/`、`repro_code/`、`results/`、`advisor_briefing/` 均保留原样。仓库继续排除 `.pt`、`.npz`、`.h5ad`、`__pycache__`、锁文件、日志、密钥、缓存和大于 25 MB 的文件。Stage 1–Stage 6 源目录、Stage 7 原件目录和旧仓库不在本工作树内写入。

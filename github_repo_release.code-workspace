@@ -1,0 +1,5 @@
+﻿{
+  "folders": [{"path": "."}],
+  "settings": {"python.defaultInterpreterPath": "E:/virtual organ/工作文件_20260927/83篇方法_双数据集隐藏单靶_20261201/group67/py311/Scripts/python.exe"},
+  "launch": {"configurations": ["构建可视化门户", "运行门户校验"]}
+}

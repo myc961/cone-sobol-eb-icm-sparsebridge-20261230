@@ -1,0 +1,6 @@
+﻿{
+  "python.defaultInterpreterPath": "E:/virtual organ/工作文件_20260927/83篇方法_双数据集隐藏单靶_20261201/group67/py311/Scripts/python.exe",
+  "python.analysis.extraPaths": ["${workspaceFolder}"],
+  "files.encoding": "utf8",
+  "files.exclude": {"**/__pycache__": true, "**/.mpl_runtime_tmp": true}
+}
